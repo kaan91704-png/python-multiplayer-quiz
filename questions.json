@@ -1,0 +1,50 @@
+[
+    {
+        "question": "Python'da hangi veri tipi değiştirilemez (immutable)?",
+        "options": ["List", "Dictionary", "Tuple", "Set"],
+        "correct": 2,
+        "points": 10
+    },
+    {
+        "question": "Hangi komut Python'da bir modülü içe aktarır?",
+        "options": ["include", "import", "require", "using"],
+        "correct": 1,
+        "points": 10
+    },
+    {
+        "question": "Socket programlamada TCP bağlantısı için hangi socket tipi kullanılır?",
+        "options": ["SOCK_DGRAM", "SOCK_STREAM", "SOCK_RAW", "SOCK_SEQPACKET"],
+        "correct": 1,
+        "points": 15
+    },
+    {
+        "question": "Python'da bir listenin sonuna eleman eklemek için hangi metod kullanılır?",
+        "options": ["add()", "append()", "insert()", "push()"],
+        "correct": 1,
+        "points": 10
+    },
+    {
+        "question": "JSON formatında hangi veri tipleri desteklenir?",
+        "options": ["Sadece string ve number", "String, number, boolean, null, array, object", "Sadece array ve object", "Tüm Python veri tipleri"],
+        "correct": 1,
+        "points": 15
+    },
+    {
+        "question": "Python'da bir dosyayı okumak için hangi mod kullanılır?",
+        "options": ["'w'", "'r'", "'a'", "'x'"],
+        "correct": 1,
+        "points": 10
+    },
+    {
+        "question": "Threading modülünde bir thread oluşturmak için hangi sınıf kullanılır?",
+        "options": ["Process", "Thread", "Task", "Worker"],
+        "correct": 1,
+        "points": 15
+    },
+    {
+        "question": "Python'da bir sözlüğün (dictionary) tüm anahtarlarını almak için hangi metod kullanılır?",
+        "options": ["keys()", "items()", "values()", "get()"],
+        "correct": 0,
+        "points": 10
+    }
+]
